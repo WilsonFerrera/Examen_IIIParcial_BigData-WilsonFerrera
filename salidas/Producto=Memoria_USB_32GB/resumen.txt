@@ -1,0 +1,4 @@
+Total de ventas para Memoria USB 32GB: 21761.66
+Promedio de Precio Unitario: 711.2955555555556
+Cantidad de registros: 9
+Precio Unitario promedio: 711.2955555555556

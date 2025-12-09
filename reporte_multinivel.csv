@@ -1,0 +1,51 @@
+Cliente,Producto,Ciudad,Categoria_Cliente,Total_Ventas,Promedio_Precio_Unitario,Cantidad_Compras
+Diana Romero,"Monitor 24""",,,11982.49,798.4300000000001,5
+Carlos Pérez,Teclado mecánico,,,9763.7,626.6225000000001,4
+Diana Romero,Laptop,,,9557.460000000001,854.1075000000001,4
+Jorge Sánchez,"Monitor 24""",,,9402.869999999999,1083.995,2
+Lucía Torres,Laptop,,,8487.41,1379.345,2
+Diana Romero,Disco SSD 500GB,,,7790.219999999999,904.245,4
+Carlos Pérez,"Monitor 24""",,,7172.18,1052.675,2
+Luis Hernández,Memoria USB 32GB,,,6978.05,1395.61,1
+Lucía Torres,Disco SSD 500GB,,,6734.77,723.3425,4
+Diana Romero,Audífonos Bluetooth,,,6313.88,747.9900000000001,3
+Jorge Sánchez,Laptop,,,6214.66,805.2633333333333,3
+Carlos Pérez,Disco SSD 500GB,,,5677.1900000000005,820.675,2
+Diana Romero,Impresora,,,5531.85,590.2233333333334,3
+Jorge Sánchez,Disco SSD 500GB,,,5460.6,769.5799999999999,2
+Pedro Díaz,Audífonos Bluetooth,,,5271.52,1317.88,1
+Pedro Díaz,Teclado mecánico,,,5249.52,1312.38,1
+Carlos Pérez,Impresora,,,4862.08,1215.52,1
+Diana Romero,Mouse inalámbrico,,,4472.31,745.385,2
+Lucía Torres,Teclado mecánico,,,4120.639999999999,453.78333333333336,3
+Ana Gómez,Teclado mecánico,,,3917.4,652.9,2
+Lucía Torres,Mouse inalámbrico,,,3726.8900000000003,540.815,2
+Luis Hernández,Teclado mecánico,,,3701.21,552.4,2
+Jorge Sánchez,Mouse inalámbrico,,,3628.08,1209.36,1
+Pedro Díaz,Memoria USB 32GB,,,3477.63,1159.21,1
+Carlos Pérez,Audífonos Bluetooth,,,3344.56,836.14,1
+Carlos Pérez,Memoria USB 32GB,,,3303.36,1101.12,1
+Lucía Torres,Memoria USB 32GB,,,2839.5,946.5,1
+Ana Gómez,"Monitor 24""",,,2765.16,921.72,1
+Luis Hernández,Laptop,,,2660.34,221.42666666666665,3
+Ana Gómez,Mouse inalámbrico,,,2635.44,1317.72,1
+Jorge Sánchez,Impresora,,,2620.79,678.69,3
+María López,"Monitor 24""",,,2571.1800000000003,429.15,2
+Ana Gómez,Memoria USB 32GB,,,2518.45,298.11,3
+María López,Memoria USB 32GB,,,2504.67,834.89,1
+Lucía Torres,Audífonos Bluetooth,,,2219.77,710.245,2
+María López,Mouse inalámbrico,,,2151.1800000000003,310.97,2
+Diana Romero,Teclado mecánico,,,2056.19,636.295,2
+Pedro Díaz,Mouse inalámbrico,,,2051.59,1025.795,2
+Carlos Pérez,Laptop,,,1748.92,874.46,2
+Luis Hernández,Impresora,,,1587.74,793.87,2
+María López,Audífonos Bluetooth,,,1509.21,754.605,2
+Luis Hernández,Mouse inalámbrico,,,1380.01,419.0833333333333,3
+Luis Hernández,Audífonos Bluetooth,,,1375.65,1375.65,1
+Carlos Pérez,Mouse inalámbrico,,,1350.06,457.77,2
+María López,Impresora,,,1264.83,1264.83,1
+Ana Gómez,Laptop,,,1224.24,1224.24,1
+Pedro Díaz,"Monitor 24""",,,421.6,421.6,1
+Pedro Díaz,Disco SSD 500GB,,,237.72,237.72,1
+Jorge Sánchez,Memoria USB 32GB,,,140.0,70.0,1
+Lucía Torres,Impresora,,,132.52,132.52,1

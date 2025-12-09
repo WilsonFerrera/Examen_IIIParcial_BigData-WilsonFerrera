@@ -1,0 +1,4 @@
+Total de ventas para Monitor 24": 34315.479999999996
+Promedio de Precio Unitario: 805.1623076923078
+Cantidad de registros: 13
+Precio Unitario promedio: 805.1623076923078

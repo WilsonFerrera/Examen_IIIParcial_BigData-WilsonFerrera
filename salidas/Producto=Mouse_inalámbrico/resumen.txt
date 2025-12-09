@@ -1,0 +1,4 @@
+Total de ventas para Mouse inalámbrico: 21395.559999999998
+Promedio de Precio Unitario: 663.0533333333333
+Cantidad de registros: 15
+Precio Unitario promedio: 663.0533333333333

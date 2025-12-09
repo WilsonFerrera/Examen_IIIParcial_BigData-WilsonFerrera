@@ -1,0 +1,4 @@
+Total de ventas para Impresora: 15999.81
+Promedio de Precio Unitario: 727.9409090909091
+Cantidad de registros: 11
+Precio Unitario promedio: 727.9409090909091

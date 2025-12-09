@@ -1,0 +1,4 @@
+Total de ventas para Audífonos Bluetooth: 20034.590000000004
+Promedio de Precio Unitario: 870.3340000000001
+Cantidad de registros: 10
+Precio Unitario promedio: 870.3340000000001

@@ -1,0 +1,4 @@
+Total de ventas para Disco SSD 500GB: 25900.5
+Promedio de Precio Unitario: 763.7369230769231
+Cantidad de registros: 13
+Precio Unitario promedio: 763.7369230769231
